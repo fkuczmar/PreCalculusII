@@ -20,51 +20,52 @@ The retrograde motion of Mars and the outer planets.
 \end{exploration}
 
 \begin{exploration}  \label{Eddfsdfd6yhh}
-Assume for this problem that Earth and Mars rotate about the sun at constant rates in circular orbits that lie in the same plane. Mars has an orbital period of Mars to be 687 earth days and an orbital radius of $1.524$ astronomical units. Earth has an orbital period of $365$ days and an orbital radius of $1$ astronomical unit.
+Assume for this problem that Earth and Mars rotate about the sun at constant rates in circular orbits that lie in the same plane. Mars has an orbital radius of $r_2 = 1.524$ astronomical units. Earth has an orbital radius of $r_1=1$ astronomical unit.
 
-\begin{enumerate}
-
-\item Parameterize the motions of earth and mars about the sun in terms of the number of earth days. Assume
-
-\begin{itemize}
-
-\item{The sun is at the origin.}
-
-\item{The planets rotate counterclockwise at constant rates about the sun.} 
-
-\item{The earth has coordinates $(1,0)$ a time $t=0$ days.}
-
-\item{The vector from the sun to Mars has polar angle $\theta_0$ at time $t=0$.}
-
-\end{itemize}
-
-\item Express the position of Mars relative to Earth in terms of the vectors $\overrightarrow{SE}$ and $\overrightarrow{SM}$
-that respectively give the positions of Earth and Mars relative to the sun.
-
-
-\item Use part (b)  to parameterize the motion of mars relative to the earth (with the earth  fixed at the point $(0,-4)$.
-
-
-\item Check your work using the demonstration below by inputting the correct functions in Lines 3, 4, 6, 7, 9, and 10.
-
-Access Desmos interactive at
- 
-\href{https://www.desmos.com/calculator/htc4xgrjxs}{Mars Retrograde Motion}
+\href{https://www.desmos.com/calculator/bxczvdznhp}{Mars Retrograde Motion}
 
  
 \begin{onlineOnly}
     \begin{center}
-\desmos{htc4xgrjxs}{900}{600}
+\desmos{bxczvdznhp}{900}{600}
 \end{center}
 \end{onlineOnly}
 
-\item Compute the synodic period of Mars as seen from Earth. This is the time, measured in earth days, it takes Earth to ``lap'' Mars. It is the time it takes Mars to return to the same position relative to the sun as seen from Earth. 
 
-\item Sketch \emph{by hand} graphs of the $x$-coordinate functions for the motions of Earth and Mars on the same coordinate system. Label the exact coordinates of at least two turning points on each graph. Label the axes with the appropriate variable names and units.
+\begin{enumerate}
+        \item Express the vector ${\bf p}_{E/S}$ giving position of Earth relative to the sun in terms of the number of earth years $t$ since the Earth and Mars were simultaneously on the positive $x$-axis. Use the coordinate system of the animation. Work in general, using $r_1$ for the radius of the earth's orbit and $\omega_1$ for the rotation rate (in rad/earth year) of the earth about the sun.
 
-\item Sketch \emph{by hand} graphs of the $y$-coordinate functions for the motions of Earth and Mars on the same coordinate system. Label the exact coordinates of at least two turning points on each graph. Label the axes with the appropriate variable names and units.
+What is the value of $\omega_1$? $\answer{2\pi}$ rad/Earth year.
 
-\end{enumerate}
+        \item Express the vector ${\bf p}_{M/S}$ giving position of Mars relative to the sun in terms of the same variable $t$. Suppose for the moment that Mars rotates about the sun at the rate of $\omega_2$ rad/Earth year.  Work in general, using $r_2$ for the radius of the the orbit.
+
+\item Use Kepler's third law, that for a group of planets orbiting a common sun in circles, the square of the orbital period is proportional to the cube of the orbital radius, to express $\omega_2$ in terms of $r_1$, $r_2$, and $\omega_1$. Work in general.
+
+What is the value of $\omega_2$? $\answer{2\pi/1.524^{3/2}}$ rad/Earth year.
+
+        \item Use the animation to approximate the synodic period for the motion of Mars as viewed from Earth.
+
+        \item Use the rotation rates in (a) and (b) to find an expression for the synodic period (in days) of the motion of Mars as viewed from Earth. Work in general with the parameters $r_1$, $r_2$, $\omega_1$, and $\omega_2$.  Then use the values of these parameters to approximate the synodic period. Compare this with the table and your approximation.
+
+You should get the expression
+\[
+     T = \frac{2\pi}{\omega_1 - \omega_2} = \frac{1}{1 - (1.524)^{-3/2}}
+\]
+for the synodic period measured in Earth years. Then take 365.25 for the number of days in our year.
+
+\item Find expressions (in terms of $t$) for the velocities ${\bf v}_{E/S}$, ${\bf v}_{M/S}$ of Earth and Mars relative to the sun. Keep working in general 
+
+        \item Express the vector ${\bf p}_{M/E}$ giving position of Mars relative to Earth in terms of the same variable $t$. Keep working in general.
+
+        \item Use (e) to find an expression for the velocity ${\bf v}_{M/E}$ of Mars relative to earth.  Keep working in general.
+
+        \item Use the animation to approximate the retrograde interval in days.
+
+        \item Use (g) and (h) to find an expression for the retrograd interval in earth years. Work in general with orbital radii $r_1$, $r_2$ and rotation rates $\omega_1$, $\omega_2$ for Earth and Mars, respectively.
+
+        \item Use (j) to compute the retrograde interval in Earth days.
+    \end{enumerate}
+
 
 Access Geogebra interactive at
  
