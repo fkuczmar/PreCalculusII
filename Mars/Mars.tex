@@ -33,17 +33,42 @@ Assume for this problem that Earth and Mars rotate about the sun at constant rat
 
 
 \begin{enumerate}
-        \item Express the vector ${\bf p}_{E/S}$ giving position of Earth relative to the sun in terms of the number of earth years $t$ since the Earth and Mars were simultaneously on the positive $x$-axis. Use the coordinate system of the animation. Work in general, using $r_1$ for the radius of the earth's orbit and $\omega_1$ for the rotation rate (in rad/earth year) of the earth about the sun.
+        \item Express the vector ${\bf p}_{E/S} = \overrightarrow{SE}$ giving position of Earth relative to the sun in terms of the number of earth years $t$ since the Earth and Mars were simultaneously on the positive $x$-axis. Use the coordinate system of the animation. Work in general, using $r_1$ for the radius of the earth's orbit and $\omega_1$ for the rotation rate (in rad/earth year) of the earth about the sun.
 
 What is the value of $\omega_1$? $\answer{2\pi}$ rad/Earth year.
 
-        \item Express the vector ${\bf p}_{M/S}$ giving position of Mars relative to the sun in terms of the same variable $t$. Suppose for the moment that Mars rotates about the sun at the rate of $\omega_2$ rad/Earth year.  Work in general, using $r_2$ for the radius of the the orbit.
+        \item Express the vector ${\bf p}_{M/S} = \overrightarrow{SM}$ giving position of Mars relative to the sun in terms of the same variable $t$. Suppose for the moment that Mars rotates about the sun at the rate of $\omega_2$ rad/Earth year.  Work in general, using $r_2$ for the radius of the the orbit.
 
 \item Use Kepler's third law, that for a group of planets orbiting a common sun in circles, the square of the orbital period is proportional to the cube of the orbital radius, to express $\omega_2$ in terms of $r_1$, $r_2$, and $\omega_1$. Work in general.
+
+Letting $T_1$ and $T_2$ be the respective periods of Earth and Mars, you should first get the equality
+\[
+  \frac{r_1^3}{T_1^2} = \frac{r_2^3}{T_2^2}.
+\]
+And then
+\[
+    T_2 = \left( \frac{r_2}{r_1} \right)^{3/2}T_1.
+\]
+So 
+\begin{align*}
+ \omega_2 &= \frac{2\pi}{T_2} \\
+                 &= \frac{2\pi}{T_1}  \left( \frac{r_1}{r_2} \right)^{3/2} \\
+                 &= \omega_1 \left( \frac{r_1}{r_2} \right)^{3/2}.
+\end{align*}
 
 What is the value of $\omega_2$? $\answer{2\pi/1.524^{3/2}}$ rad/Earth year.
 
         \item Use the animation to approximate the synodic period for the motion of Mars as viewed from Earth.
+
+ 
+\begin{onlineOnly}
+    \begin{center}
+\desmos{dr36mvcche}{900}{600}
+\end{center}
+\end{onlineOnly}
+
+\href{https://www.desmos.com/calculator/dr36mvcche}{Mars and Outer Planets}
+
 
         \item Use the rotation rates in (a) and (b) to find an expression for the synodic period (in days) of the motion of Mars as viewed from Earth. Work in general with the parameters $r_1$, $r_2$, $\omega_1$, and $\omega_2$.  Then use the values of these parameters to approximate the synodic period. Compare this with the table and your approximation.
 
@@ -53,15 +78,32 @@ You should get the expression
 \]
 for the synodic period measured in Earth years. Then take 365.25 for the number of days in our year.
 
-\item Find expressions (in terms of $t$) for the velocities ${\bf v}_{E/S}$, ${\bf v}_{M/S}$ of Earth and Mars relative to the sun. Keep working in general 
+\item Find expressions (in terms of $t$) for the velocities ${\bf v}_{E/S}$, ${\bf v}_{M/S}$ of Earth and Mars relative to the sun. Keep working in general.
 
-        \item Express the vector ${\bf p}_{M/E}$ giving position of Mars relative to Earth in terms of the same variable $t$. Keep working in general.
+You should get
+\[
+     {\bf v}_{E/S} = \langle -r_1\omega_1\sin(\omega_1 t) ,  r_1\omega_1\cos(\omega_1 t) \rangle
+\] 
+and
+\[
+     {\bf v}_{M/S} = \langle -r_2\omega_2\sin(\omega_2 t) ,  r_2\omega_2\cos(\omega_2 t) \rangle.
+\] 
 
-        \item Use (e) to find an expression for the velocity ${\bf v}_{M/E}$ of Mars relative to earth.  Keep working in general.
+        \item Express the vector ${\bf p}_{M/E} = \overrightarrow{EM}$ giving position of Mars relative to Earth in terms of the same variable $t$. Keep working in general.
+
+        \item Use (f) to find an expression for the velocity ${\bf v}_{M/E}$ of Mars relative to earth.  Keep working in general.
 
         \item Use the animation to approximate the retrograde interval in days.
 
-        \item Use (g) and (h) to find an expression for the retrograd interval in earth years. Work in general with orbital radii $r_1$, $r_2$ and rotation rates $\omega_1$, $\omega_2$ for Earth and Mars, respectively.
+        \item Use (g) and (h) to find an expression for the retrograde interval in earth years. Work in general with orbital radii $r_1$, $r_2$ and rotation rates $\omega_1$, $\omega_2$ for Earth and Mars, respectively.
+
+This is the challenging part. The key point is that the retrograde motion begins (at point $A$) when the vectors ${\bf v}_{M/E}$ and ${\bf p}_{M/E}$ point in opposite directions (ie. when Mars is moving directly toward Earth) and ends when ${\bf v}_{M/E}$ and ${\bf p}_{M/E}$ point in the same direction (ie. when Mars is moving directly toward Earth). The key then is to find the time when the retrograde motion ends and double that time.
+
+You should get
+\[
+    \frac{2}{w_{1}-w_{2}}\arccos\left(\frac{r_{2}^{2}w_{2}+r_{1}^{2}w_{1}}{r_{1}r_{2}\left(w_{1}+w_{2}\right)}\right)
+\]
+for the retrograd interval.
 
         \item Use (j) to compute the retrograde interval in Earth days.
     \end{enumerate}
